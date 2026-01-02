@@ -1,7 +1,7 @@
 bl_info = {
     "name": "App Template Util",
     "author": "Alfonso Annarumma",
-    "version": (0, 7),
+    "version": (0, 1),
     "blender": (4, 5, 0),
     "location": "Top Bar (blender icon) > Create App Template from current file",
     "description": "Create a custom App template (startup file) from current file",
@@ -60,3 +60,4 @@ def unregister():
 
 if __name__ == "__main__":
     register()
+
