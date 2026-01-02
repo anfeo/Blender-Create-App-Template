@@ -38,8 +38,8 @@ class WM_OT_create_app_template(Operator):
     )
 
     include_startup_py: BoolProperty(
-        name="Add startup.py",
-        description="Include a startup.py file for custom script execution",
+        name="Add __init__.py",
+        description="Include a  __init__ file for custom script execution",
         default=False
     )
 
@@ -74,6 +74,7 @@ class WM_OT_create_app_template(Operator):
     def invoke(self, context, event):
         wm = context.window_manager
         return wm.invoke_props_dialog(self)
+
 
 
 
